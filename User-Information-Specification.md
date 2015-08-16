@@ -6,7 +6,11 @@ Essentially, the user roles that are permitted to perform these operations shoul
 
 ### Tasks
 
+The following user stories are necessary to complete the feature:
 
+* A user can manually add the employee information
+* A user can add multiple employee information by uploading a properly formatted CSV file.
+* A user can update the employee information
 
 ### Database Changes
 
