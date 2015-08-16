@@ -1,4 +1,4 @@
 * Specification
-    * [Proposed Format](Specification-Proposed-Format)
+    * [Proposed Specification Format](Proposed-Specification-Format)
     * [User Information Specification](User-Information-Specification)
 
