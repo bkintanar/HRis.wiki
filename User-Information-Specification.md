@@ -16,4 +16,4 @@ Essentially, the user roles that are permitted to perform these operations shoul
 
 ### Technologies, Libraries, and Extensions
 
-* Job Queues will utilise beanstalkd and supervisor. 
+* Job queues will utilise beanstalkd and supervisor. 
