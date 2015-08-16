@@ -2,6 +2,6 @@ HRis Wiki
 ===
 
 * Specification
-    * Proposed Format
-    * [User-Information-Specification](User Information Specification)
+    * [Proposed Format](Specification-Proposed-Format)
+    * [User Information Specification](User-Information-Specification)
 
