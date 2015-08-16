@@ -1,6 +1,3 @@
-Proposed Format
-===
-
 ### Description
 
 _The description of the feature to be implemented. Should be short and concise._
