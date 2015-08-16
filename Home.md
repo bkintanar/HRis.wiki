@@ -3,5 +3,5 @@ HRis Wiki
 
 * Specification
     * Proposed Format
-    * User Information Collection Spec
+    * [User-Information-Specification](User Information Specification)
 
